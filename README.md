@@ -27,8 +27,8 @@ A local-first, end-to-end encrypted messaging application that demonstrates secu
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/Sevdevs/-e2e-encrypted-messaging.git
-   cd -- -e2e-encrypted-messaging
+   git clone https://github.com/Sevdevs/e2e-encrypted-messaging.git
+   cd e2e-encrypted-messaging
    ```
 
 2. **Create environment file**
