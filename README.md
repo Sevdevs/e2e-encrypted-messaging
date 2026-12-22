@@ -297,7 +297,7 @@ This project is for **demonstration purposes only**. Do NOT use for:
 
 ## Contact
 
-Heinz Jäger · hjxger@gmail.com · [LinkedIn](https://www.linkedin.com/in/hjxger/) · [GitHub](https://github.com/Sevdevs)
+Heinz Jäger · hjxger@proton.me · [LinkedIn](https://www.linkedin.com/in/hjxger/) · [GitHub](https://github.com/Sevdevs)
 
 ---
 
