@@ -1,5 +1,7 @@
 # E2E Encrypted Messaging App
 
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) ![React](https://img.shields.io/badge/React-18-20232A?logo=react&logoColor=61DAFB) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white) ![Crypto](https://img.shields.io/badge/crypto-Web%20Crypto%20API-6f42c1)
+
 > **Security Notice:** This is a portfolio demonstration project, **not production-ready**. Do not use for sensitive communications.
 
 ## Overview
@@ -25,8 +27,8 @@ A local-first, end-to-end encrypted messaging application that demonstrates secu
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
-   cd e2e-messaging-app
+   git clone https://github.com/Sevdevs/-e2e-encrypted-messaging.git
+   cd -- -e2e-encrypted-messaging
    ```
 
 2. **Create environment file**
@@ -295,9 +297,7 @@ This project is for **demonstration purposes only**. Do NOT use for:
 
 ## Contact
 
-Heinz W. Jager
-hjxger@gmail.com
-[<a href="URL"><img src="https://www.linkedin.com/in/hjxger/">LinkedIn</a> ](https://www.linkedin.com/in/hjxger/)
+Heinz Jäger · hjxger@gmail.com · [LinkedIn](https://www.linkedin.com/in/hjxger/) · [GitHub](https://github.com/Sevdevs)
 
 ---
 
